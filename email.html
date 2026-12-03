@@ -1,0 +1,1167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Coop | Email Marketing</title>
+
+<style>
+:root {
+  --orange: #e5661d;
+  --dark: #382015;
+  --cream: #fff8ef;
+  --light: #f4e7d7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+}
+
+a {
+  color: inherit;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+}
+
+/* ACTUAL COOP LOGO */
+
+.coop-logo {
+  display: block;
+  width: 200px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 15px;
+  object-fit: contain;
+}
+
+.email-header .coop-logo {
+  width: 220px;
+}
+
+.email-footer .coop-logo {
+  width: 180px;
+}
+
+.small-tagline {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-top: 7px;
+}
+
+.btn {
+  display: inline-block;
+  border: 0;
+  border-radius: 8px;
+  background: var(--dark);
+  color: white;
+  padding: 17px 28px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.btn:hover {
+  background: var(--orange);
+}
+
+.section-intro {
+  max-width: 680px;
+  margin: 0 auto 40px;
+  line-height: 1.7;
+  color: #68574e;
+}
+
+/* STEP 1: SIGN-UP FORM */
+
+.signup-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f58b29, #cf5015);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 65px 20px;
+}
+
+.signup-box {
+  width: 100%;
+  max-width: 550px;
+  padding: 42px;
+  background: var(--cream);
+  border-radius: 20px;
+  box-shadow: 0 15px 40px #0003;
+  text-align: center;
+}
+
+.signup-box h1 {
+  font-size: 34px;
+  margin: 30px 0 15px;
+}
+
+.signup-description {
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.offer {
+  color: var(--orange);
+  font-weight: 900;
+}
+
+.signup-form {
+  text-align: left;
+  margin-top: 28px;
+}
+
+.field {
+  margin-bottom: 20px;
+}
+
+.field label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.optional {
+  font-size: 12px;
+  color: #777;
+  font-weight: normal;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  border: 1px solid #d8c7ba;
+  background: white;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 15px;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: 2px solid var(--orange);
+}
+
+.check-area {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin: 20px 0;
+}
+
+.check-area input {
+  margin-top: 3px;
+  accent-color: var(--orange);
+}
+
+.check-area label {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.submit-btn {
+  width: 100%;
+}
+
+.privacy-text {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #68574e;
+  margin-top: 20px;
+}
+
+.form-message {
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 1.6;
+  color: #9a3715;
+}
+
+/* STEP 2: LIST-BUILDING STRATEGY */
+
+.strategy-section {
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.strategy-section h2,
+.preview-section h2 {
+  font-size: 37px;
+}
+
+.strategy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.strategy-card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: left;
+  border-top: 7px solid var(--orange);
+  box-shadow: 0 8px 25px #00000012;
+}
+
+.card-number {
+  color: var(--orange);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.strategy-card h3 {
+  font-size: 24px;
+  margin: 13px 0 24px;
+}
+
+.strategy-card h4 {
+  font-size: 15px;
+  color: #d85b17;
+  margin: 24px 0 8px;
+}
+
+.strategy-card p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #57463c;
+  margin: 0;
+}
+
+.strategy-note {
+  max-width: 800px;
+  margin: 35px auto 0;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #68574e;
+}
+
+/* STEP 3: MAILBOX PREVIEW */
+
+.preview-section {
+  padding: 90px 20px;
+  background: var(--light);
+  text-align: center;
+}
+
+.mailbox {
+  max-width: 850px;
+  background: white;
+  margin: auto;
+  border-radius: 17px;
+  overflow: hidden;
+  text-align: left;
+  box-shadow: 0 14px 40px #00000020;
+}
+
+.mailbox-toolbar {
+  background: #f6f6f6;
+  border-bottom: 1px solid #ddd;
+  padding: 17px 25px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.dots {
+  display: flex;
+  gap: 6px;
+}
+
+.dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+
+.red { background: #ff605c; }
+.yellow { background: #ffbd44; }
+.green { background: #00ca4e; }
+
+.mailbox-label {
+  color: #777;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.mailbox-info {
+  padding: 28px 35px;
+  border-bottom: 1px solid #ddd;
+}
+
+.mailbox-info h3 {
+  font-size: 24px;
+  margin: 0 0 20px;
+}
+
+.mailbox-info p {
+  font-size: 14px;
+  color: #555;
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+.mailbox-info strong {
+  color: #222;
+}
+
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  margin-right: 9px;
+  border-radius: 50%;
+  background: var(--orange);
+  color: white;
+  font-weight: bold;
+}
+
+.email {
+  max-width: 650px;
+  margin: auto;
+}
+
+/* EMAIL HEADER */
+
+.email-header {
+  background: var(--orange);
+  padding: 36px 20px;
+  text-align: center;
+  color: white;
+}
+
+.email-header .small-tagline {
+  color: #ffe8d5;
+}
+
+/* EMAIL HERO */
+
+.email-hero {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 48px 25px;
+}
+
+.email-hero h3 {
+  font-size: 38px;
+  margin: 0 0 15px;
+}
+
+.email-hero p {
+  color: #ffc58d;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* EMAIL BODY */
+
+.email-body {
+  padding: 40px;
+  color: var(--dark);
+}
+
+.email-body p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0 0 22px;
+}
+
+.sauce-highlight {
+  padding: 25px;
+  background: #fff1e2;
+  border-left: 5px solid var(--orange);
+  border-radius: 6px;
+  margin: 28px 0;
+}
+
+.sauce-highlight h4 {
+  color: #d85b17;
+  font-size: 22px;
+  margin: 0 0 12px;
+}
+
+.sauce-highlight p {
+  margin: 0;
+}
+
+.email-button-container {
+  text-align: center;
+  margin: 32px 0;
+}
+
+.email-button {
+  background: var(--orange);
+  min-width: 260px;
+}
+
+.email-button:hover {
+  background: var(--dark);
+}
+
+.email-landing-note {
+  text-align: center;
+  font-size: 12px !important;
+  color: #777;
+}
+
+.email-signoff {
+  margin-top: 32px;
+}
+
+/* BRANDED EMAIL FOOTER */
+
+.email-footer {
+  background: var(--dark);
+  color: white;
+  padding: 42px 25px;
+  text-align: center;
+}
+
+.footer-tagline {
+  color: #f2bea1;
+  letter-spacing: 2px;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.footer-divider {
+  border: 0;
+  border-top: 1px solid #795747;
+  margin: 26px 0;
+}
+
+.footer-contact {
+  color: #f3ddd0;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.email-footer a {
+  color: #ffae70;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.social-links a {
+  background: #e5661d;
+  color: white;
+  padding: 12px 19px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.social-links a:hover {
+  background: #ff9149;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  font-size: 13px;
+  margin: 23px 0;
+}
+
+.footer-small {
+  color: #d9b6a3;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.demo-note {
+  max-width: 750px;
+  margin: 25px auto 0;
+  color: #68574e;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 850px) {
+  .strategy-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .signup-box {
+    padding: 28px 22px;
+  }
+
+  .signup-box h1 {
+    font-size: 29px;
+  }
+
+  .strategy-section,
+  .preview-section {
+    padding: 60px 16px;
+  }
+
+  .strategy-section h2,
+  .preview-section h2 {
+    font-size: 29px;
+  }
+
+  .mailbox-info {
+    padding: 23px 18px;
+  }
+
+  .email-body {
+    padding: 27px 22px;
+  }
+
+  .email-hero h3 {
+    font-size: 30px;
+  }
+
+  .footer-links {
+    gap: 13px;
+  }
+
+  .coop-logo {
+    width: 170px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- STEP 1: WEBSITE SIGN-UP FORM -->
+
+<section class="signup-section" id="signup">
+
+  <div class="signup-box">
+
+    <img
+      src="The%20coop.jpeg"
+      alt="The Coop Chicken Fingers Logo"
+      class="coop-logo">
+
+    <div class="small-tagline">
+      CHICKEN • SAUCE • GOOD TIMES
+    </div>
+
+    <h1>Good Chicken.<br>Better Deals.</h1>
+
+    <p class="signup-description">
+      Join The Coop's email list and get
+      <span class="offer">10% OFF</span>
+      your next online order!
+      Be the first to hear about exclusive
+      deals, menu updates, and all things Coop.
+    </p>
+
+    <form class="signup-form" id="signupForm">
+
+      <div class="field">
+        <label for="email">
+          Email Address
+          <span class="optional">(Required)</span>
+        </label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="you@example.com"
+          autocomplete="email"
+          required>
+      </div>
+
+      <div class="field">
+        <label for="firstName">
+          First Name
+          <span class="optional">(Optional)</span>
+        </label>
+        <input
+          type="text"
+          id="firstName"
+          name="firstName"
+          placeholder="Your first name">
+      </div>
+
+      <div class="field">
+        <label for="favorite">
+          What's Your Coop Craving?
+          <span class="optional">(Optional)</span>
+        </label>
+
+        <select id="favorite" name="favorite">
+          <option value="">Choose your favorite</option>
+          <option value="tenders">Chicken Tenders</option>
+          <option value="sandwich">Chicken Sandwiches</option>
+          <option value="sauce">Signature Coop Sauce</option>
+          <option value="all">All of the Above</option>
+        </select>
+      </div>
+
+      <div class="check-area">
+        <input
+          type="checkbox"
+          id="consent"
+          required>
+
+        <label for="consent">
+          I agree to receive promotional emails
+          from The Coop, including exclusive deals
+          and menu updates approximately twice
+          a month. I can unsubscribe anytime.
+          (Required)
+        </label>
+      </div>
+
+      <button type="submit" class="btn submit-btn">
+        GET MY 10% OFF!
+      </button>
+
+      <p class="privacy-text">
+        No spam, just the good stuff.
+        We respect your privacy and will
+        never sell your personal information.
+        You'll receive a confirmation email
+        to verify your subscription before
+        receiving your discount.
+        Unsubscribe anytime.
+        <a
+          href="https://thecoopchickenfingers.com/terms"
+          target="_blank"
+          rel="noopener noreferrer">
+          Privacy Policy
+        </a>
+      </p>
+
+      <p
+        id="formMessage"
+        class="form-message"
+        role="status"
+        aria-live="polite">
+      </p>
+
+    </form>
+
+  </div>
+</section>
+
+
+<!-- STEP 2: LIST-BUILDING STRATEGY -->
+
+<section class="strategy-section" id="strategy">
+
+  <div class="container">
+
+    <h2>More Ways to Join the Coop</h2>
+
+    <p class="section-intro">
+      Whether you're stopping in for chicken,
+      grabbing food after class, or ordering
+      online, there's always a reason to
+      stay connected. Here's how The Coop
+      will build its email community.
+    </p>
+
+    <div class="strategy-grid">
+
+      <!-- CUSTOMER GROUP 1 -->
+
+      <article class="strategy-card">
+
+        <div class="card-number">
+          CUSTOMER GROUP 01
+        </div>
+
+        <h3>In-Store Customers</h3>
+
+        <h4>Where &amp; How We Collect Emails</h4>
+
+        <p>
+          Place QR codes at the register,
+          on tables, and on takeout packaging.
+          Employees can encourage customers
+          to scan and subscribe while ordering.
+          QR codes lead directly to the email
+          sign-up form.
+        </p>
+
+        <h4>Immediate Value Exchange</h4>
+
+        <p>
+          Customers receive a 10% off digital
+          coupon for their next order after
+          confirming their subscription.
+        </p>
+
+        <h4>Long-Term Value Promise</h4>
+
+        <p>
+          Subscribers receive exclusive
+          discounts, new menu announcements,
+          and early access to limited-time
+          promotions to encourage repeat visits.
+        </p>
+
+      </article>
+
+      <!-- CUSTOMER GROUP 2 -->
+
+      <article class="strategy-card">
+
+        <div class="card-number">
+          CUSTOMER GROUP 02
+        </div>
+
+        <h3>Iowa State Students</h3>
+
+        <h4>Where &amp; How We Collect Emails</h4>
+
+        <p>
+          Reach students through Instagram
+          stories, organic social media posts,
+          targeted campus advertisements,
+          and QR code flyers near Iowa State.
+          Promote convenient meals for busy
+          college students.
+        </p>
+
+        <h4>Immediate Value Exchange</h4>
+
+        <p>
+          Students receive a digital student
+          discount coupon after signing up
+          and verifying their email address.
+        </p>
+
+        <h4>Long-Term Value Promise</h4>
+
+        <p>
+          Students stay subscribed for
+          student-exclusive promotions,
+          late-night meal deals, and
+          special offers during campus
+          events and game days.
+        </p>
+
+      </article>
+
+      <!-- CUSTOMER GROUP 3 -->
+
+      <article class="strategy-card">
+
+        <div class="card-number">
+          CUSTOMER GROUP 03
+        </div>
+
+        <h3>Online Shoppers</h3>
+
+        <h4>Where &amp; How We Collect Emails</h4>
+
+        <p>
+          Promote the sign-up form through
+          The Coop's website, online ordering
+          pages, Instagram posts, and
+          digital advertisements.
+          Customers can voluntarily subscribe
+          without being automatically added
+          through a purchase.
+        </p>
+
+        <h4>Immediate Value Exchange</h4>
+
+        <p>
+          Customers receive 10% off their
+          next online order after confirming
+          their email subscription.
+        </p>
+
+        <h4>Long-Term Value Promise</h4>
+
+        <p>
+          Subscribers receive personalized
+          offers based on their preferences,
+          new menu announcements, and
+          online-ordering promotions to
+          encourage future purchases.
+        </p>
+
+      </article>
+
+    </div>
+
+    <p class="strategy-note">
+      All three customer groups must voluntarily
+      consent to receiving promotional emails.
+      Double opt-in confirmation verifies each
+      subscriber's email address. Every commercial
+      email includes a clear unsubscribe option.
+      Discounts and student offers are proposed
+      campaign incentives.
+    </p>
+
+  </div>
+</section>
+
+
+<!-- STEP 3: GENERAL EMAIL & FOOTER PREVIEW -->
+
+<section class="preview-section" id="email-preview">
+
+  <div class="container">
+
+    <h2>A Little Something From The Coop</h2>
+
+    <p class="section-intro">
+      This promotional email would be sent
+      to the entire subscriber list a few
+      months after sign-up. It reminds customers
+      about The Coop's signature sauces and
+      encourages them to order online.
+    </p>
+
+    <div class="mailbox">
+
+      <!-- MAILBOX FRAME -->
+
+      <div class="mailbox-toolbar">
+
+        <div class="dots">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+
+        <div class="mailbox-label">
+          Inbox / Promotional Email
+        </div>
+
+      </div>
+
+      <!-- EMAIL DETAILS -->
+
+      <div class="mailbox-info">
+
+        <h3>Your Next Coop Craving Awaits</h3>
+
+        <p>
+          <span class="avatar">TC</span>
+          <strong>From:</strong>
+          The Coop Chicken Fingers
+        </p>
+
+        <p>
+          <strong>To:</strong>
+          [Subscriber Email Address]
+        </p>
+
+        <p>
+          <strong>Subject:</strong>
+          Your Next Coop Craving Awaits
+        </p>
+
+      </div>
+
+      <!-- COMMERCIAL EMAIL -->
+
+      <div class="email">
+
+        <!-- EMAIL HEADER WITH ACTUAL LOGO -->
+
+        <header class="email-header">
+
+          <img
+            src="The%20coop.jpeg"
+            alt="The Coop Chicken Fingers Logo"
+            class="coop-logo">
+
+          <div class="small-tagline">
+            HAND-BREADED. NO SHORTCUTS.
+          </div>
+
+        </header>
+
+        <!-- HERO -->
+
+        <div class="email-hero">
+
+          <h3>
+            Your Next Craving<br>
+            Is Calling.
+          </h3>
+
+          <p>
+            Crispy chicken. Signature sauce.
+            Your favorite combo.
+          </p>
+
+        </div>
+
+        <!-- EMAIL BODY -->
+
+        <div class="email-body">
+
+          <p><strong>Hey [First Name],</strong></p>
+
+          <p>
+            It's been a little while since
+            you joined The Coop family,
+            and we wanted to give you
+            another reason to stop by!
+          </p>
+
+          <p>
+            Whether you're grabbing a quick
+            lunch, picking up dinner, or
+            fueling up after a long day,
+            nothing hits quite like
+            hand-breaded chicken fingers,
+            crispy fries, and your favorite
+            Coop sauce.
+          </p>
+
+          <div class="sauce-highlight">
+
+            <h4>It's All About the Sauce.</h4>
+
+            <p>
+              From our classic Coop Sauce
+              to bold flavors like Hot Honey,
+              Fox Sauce, and Jalapeño Ranch,
+              there's a sauce for every craving.
+              Find your favorite or try
+              something new with your next order!
+            </p>
+
+          </div>
+
+          <p>
+            Your next meal is only a few
+            clicks away. Check out our menu,
+            pick your favorite combo,
+            and let us handle the rest.
+          </p>
+
+          <!-- CTA BUTTON -->
+
+          <div class="email-button-container">
+
+            <a
+              class="btn email-button"
+              href="https://thecoopchickenfingers.com/menu/ames"
+              target="_blank"
+              rel="noopener noreferrer">
+              ORDER THE COOP NOW
+            </a>
+
+          </div>
+
+          <p class="email-landing-note">
+            CTA Landing Page:
+            The Coop Ames Online Menu &amp; Ordering Page
+          </p>
+
+          <p class="email-signoff">
+            See you soon!<br>
+            <strong>The Coop Team</strong>
+          </p>
+
+        </div>
+
+        <!-- BRANDED EMAIL FOOTER -->
+
+        <footer class="email-footer">
+
+          <!-- ACTUAL LOGO -->
+
+          <img
+            src="The%20coop.jpeg"
+            alt="The Coop Chicken Fingers Logo"
+            class="coop-logo">
+
+          <div class="footer-tagline">
+            HAND-BREADED. NO SHORTCUTS.
+          </div>
+
+          <hr class="footer-divider">
+
+          <!-- ADDRESS & CONTACT -->
+
+          <div class="footer-contact">
+
+            <strong>
+              The Coop Chicken Fingers
+            </strong>
+
+            <div>
+              2420 Lincoln Way, Suite 103
+            </div>
+
+            <div>
+              Ames, IA 50014
+            </div>
+
+            <div>
+              Customer Contact:
+              <a href="tel:+13194233614">
+                (319) 423-3614
+              </a>
+            </div>
+
+            <div>
+              <a
+                href="https://thecoopchickenfingers.com/"
+                target="_blank"
+                rel="noopener noreferrer">
+                thecoopchickenfingers.com
+              </a>
+            </div>
+
+          </div>
+
+          <!-- SOCIAL LINKS -->
+
+          <div class="social-links">
+
+            <a
+              href="https://www.linkedin.com/company/the-coop-chicken-fingers"
+              target="_blank"
+              rel="noopener noreferrer">
+              in LinkedIn
+            </a>
+
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer">
+              ◎ Instagram
+            </a>
+
+          </div>
+
+          <hr class="footer-divider">
+
+          <!-- FOOTER LINKS -->
+
+          <nav class="footer-links"
+               aria-label="Email footer links">
+
+            <a
+              href="https://thecoopchickenfingers.com/terms"
+              target="_blank"
+              rel="noopener noreferrer">
+              Privacy Policy
+            </a>
+
+            <a
+              href="mailto:?subject=Check%20Out%20The%20Coop%20Chicken%20Fingers&body=Thought%20you%20might%20like%20The%20Coop!%20Check%20out%20their%20menu%3A%20https%3A%2F%2Fthecoopchickenfingers.com%2Fmenu%2Fames">
+              Forward to a Friend
+            </a>
+
+            <a
+              href="#unsubscribe"
+              id="unsubscribeLink">
+              Unsubscribe
+            </a>
+
+          </nav>
+
+          <p class="footer-small">
+            You're receiving this sample
+            promotional email because you
+            subscribed to The Coop's email list.
+            You can unsubscribe from future
+            promotional messages at any time.
+          </p>
+
+          <p class="footer-small">
+            © 2026 The Coop Chicken Fingers.
+            All rights reserved.
+          </p>
+
+        </footer>
+
+      </div>
+
+    </div>
+
+    <p class="demo-note">
+      Educational marketing campaign preview.
+      Live sign-up, double opt-in confirmation,
+      coupon delivery, and unsubscribe processing
+      require an email marketing service.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- DEMO JAVASCRIPT -->
+
+<script>
+const form = document.getElementById("signupForm");
+const message = document.getElementById("formMessage");
+
+form.addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  if (!form.reportValidity()) return;
+
+  message.textContent =
+    "This is a campaign preview. Connect an " +
+    "email marketing platform to submit your " +
+    "subscription and receive a confirmation email.";
+});
+
+const unsubscribeLink =
+  document.getElementById("unsubscribeLink");
+
+unsubscribeLink.addEventListener("click", function(event) {
+  event.preventDefault();
+
+  alert(
+    "Unsubscribe preview: A live campaign " +
+    "would open a secure unsubscribe page " +
+    "managed by the email marketing service."
+  );
+});
+</script>
+
+</body>
+</html>
