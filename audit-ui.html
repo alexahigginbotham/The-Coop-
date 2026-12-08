@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Coop website ui audit findings and recommendations.">
+  <title>The Coop | UI AUDIT</title>
+  <style>
+    :root { --red:#c6321b; --orange:#ff781d; --cream:#fff0d5; --brown:#32190f; --white:#fffaf1; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; background:var(--cream); color:var(--brown); }
+    a { text-decoration:none; }
+    nav { background:var(--brown); padding:20px 5%; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:18px; }
+    .logo { color:white; font-size:25px; font-weight:900; white-space:nowrap; }
+    .logo span { color:var(--orange); }
+    .nav-links { display:flex; flex-wrap:wrap; gap:18px; }
+    .nav-links a { color:white; font-weight:bold; font-size:13px; }
+    .nav-links a:hover { color:var(--orange); }
+    .audit-hero { padding:72px 20px 64px; text-align:center; background:var(--red); color:white; }
+    .eyebrow { margin:0 0 16px; color:var(--orange); text-transform:uppercase; letter-spacing:3px; font-size:13px; font-weight:900; }
+    .audit-hero h1 { margin:0 0 15px; color:var(--white); font-size:clamp(38px,7vw,68px); line-height:1.05; font-weight:900; }
+    .audit-hero h2 { margin:0 0 14px; font-size:clamp(21px,3vw,30px); }
+    .byline { margin:0; font-weight:bold; }
+    main { max-width:1050px; margin:0 auto; padding:52px 20px 76px; }
+    .audit-card { position:relative; margin:0 0 24px; padding:32px 34px; background:var(--white); border:1px solid #e2c9a9; border-radius:16px; box-shadow:6px 6px 0 rgba(198,50,27,.15); }
+    .section-number { color:var(--red); font-size:13px; font-weight:900; letter-spacing:2px; }
+    .audit-card h2 { margin:10px 0 16px; font-size:clamp(24px,4vw,32px); }
+    .audit-card p { margin:0 0 15px; font-size:16px; line-height:1.85; }
+    .audit-card p:last-child { margin-bottom:0; }
+    .audit-nav { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top:32px; }
+    .audit-nav a { display:inline-block; padding:12px 17px; background:var(--orange); color:var(--brown); border:2px solid var(--brown); border-radius:8px; font-weight:900; font-size:13px; }
+    .audit-nav a:hover { background:#ffab63; }
+    footer { background:var(--brown); color:white; text-align:center; padding:34px 20px; }
+    footer p { margin:7px 0; color:#e3c9b9; font-size:14px; }
+    footer a { color:var(--orange); font-weight:bold; }
+    @media(max-width:700px) {
+      nav { justify-content:center; text-align:center; }
+      .nav-links { justify-content:center; gap:12px; }
+      .audit-hero { padding:54px 18px; }
+      main { padding:32px 14px 54px; }
+      .audit-card { padding:24px 20px; }
+      .audit-card p { font-size:15px; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">THE <span>COOP</span></a>
+    <div class="nav-links"><a href="index.html">HOME</a>
+<a href="audit-ux.html">UX AUDIT</a>
+<a href="audit-ui.html">UI AUDIT</a>
+<a href="audit-seo.html">SEO AUDIT</a>
+<a href="audit-performance.html">PERFORMANCE</a>
+<a href="ads.html">OUR ADS</a>
+<a href="landing.html">NEW SAUCE</a>
+<a href="email.html">EMAIL MARKETING</a></div>
+  </nav>
+  <header class="audit-hero">
+    <p class="eyebrow">Website Audit · User Interface</p>
+    <h1>UI AUDIT</h1>
+    <h2>The Coop Website Audit</h2>
+    <p class="byline">Alexa, Lilli, Manny, Mason</p>
+  </header>
+  <main>
+    
+        <section class="audit-card">
+          <div class="section-number">01</div>
+          <h2>Overview</h2>
+          <p>The UI audit for The Coop evaluates the website’s design, including color contrast, typography, spacing, visual hierarchy, and navigation. We have identified strengths and usability issues to determine how effectively the website shows information, and how easy the website is to use.</p>
+        </section>
+        <section class="audit-card">
+          <div class="section-number">02</div>
+          <h2>Homepage</h2>
+          <p>The homepage meets WCAG contrast requirements. The text “Coop Sauce is the one everyone talks about. But the hot honey, Fox Sauce, and jalapeño ranch have their fans too” had a contrast ratio of 8.45:1, while the text about the chicken fingers had a ratio of 10.21:1. Both exceed the minimum of 4.5:1 for normal text. The main heading and food images provide a clear visual hierarchy, while the white space, typography, and spacing make the page easy to scan for the user. Important information is also visible above the fold.</p>
+        </section>
+        <section class="audit-card">
+          <div class="section-number">03</div>
+          <h2>Menu</h2>
+          <p>The menu description “Three tenders with bacon, cheese, and sauce on two slices of Texas toast, served with crinkle-cut fries” had a contrast ratio of 8.45:1, which meets the WCAG minimum of 4.5:1. Products are organized into clear categories, including Meals, Packs, A La Carte, Shakes, Drinks &amp; Cookies, and Sauces. The category headings are easy to scan, and the ordering controls are easy to identify. Navigation is consistent with the homepage.</p>
+        </section>
+        <section class="audit-card">
+          <div class="section-number">04</div>
+          <h2>Our Sauces</h2>
+          <p>The color and contrast on the “Our Sauces” page was very readable. The text “Creamy, orange, and a little tangy. It&#x27;s the one people ask about by name — and the one they always get extra of” had a measured contrast ratio of 10.21:1. The text “Creamy with a black pepper kick. Pairs well with everything, and loyal to nobody but you” had a ratio of 17.25:1. Both measurements exceed the WCAG minimum of 4.5:1 for regular-sized text and pass the contrast requirement for normal text. The page presents information about the sauces alongside images of the products. These images are clear, well sized, and do not distract the eyes. Everything connects to the worded description and makes sense. The sauce names and descriptions are easy to distinguish and the page is easy to understand. It follows the rules of visual hierarchy.</p>
+        </section>
+        <section class="audit-card">
+          <div class="section-number">05</div>
+          <h2>Cart</h2>
+          <p>The “Add coupon or gift card” text on the “Cart” page had a contrast ratio of 19.43:1, exceeding the WCAG minimum of 4.5:1. The cart clearly displays selected items and order details, while labeled buttons and controls make it easy for users to understand the next steps. The cart page clearly presents selected items and order details, and is easy to use. All buttons and controls are clearly labeled and have a good hierarchy.</p>
+        </section>
+        <section class="audit-card">
+          <div class="section-number">06</div>
+          <h2>Overall Findings</h2>
+          <p>Overall, the pages use headings, descriptive text, images, and categories to organize information and help users navigate easily. All measured text elements meet the WCAG minimum contrast ratio of 4.5:1 for normal text. However, inconsistent navigation between the homepage and menu may make it more difficult for users to return to other sections of the website.</p>
+        </section>
+    <div class="audit-nav">
+      <a href="audit-ux.html">UX Audit</a>
+      <a href="audit-ui.html">UI Audit</a>
+      <a href="audit-seo.html">SEO Audit</a>
+      <a href="audit-performance.html">Performance Audit</a>
+      <a href="index.html#coop-project">Project Summary</a>
+    </div>
+  </main>
+  <footer>
+    <p><strong>THE COOP CHICKEN FINGERS</strong></p>
+    <p>WE DON'T PLAY CHICKEN. WE FRY IT.</p>
+    <p>The Coop Sauce Digital Advertising Campaign</p>
+  </footer>
+</body>
+</html>
