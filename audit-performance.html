@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Coop website performance audit findings and recommendations.">
+  <title>The Coop | PERFORMANCE AUDIT</title>
+  <style>
+    :root { --red:#c6321b; --orange:#ff781d; --cream:#fff0d5; --brown:#32190f; --white:#fffaf1; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; background:var(--cream); color:var(--brown); }
+    a { text-decoration:none; }
+    nav { background:var(--brown); padding:20px 5%; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:18px; }
+    .logo { color:white; font-size:25px; font-weight:900; white-space:nowrap; }
+    .logo span { color:var(--orange); }
+    .nav-links { display:flex; flex-wrap:wrap; gap:18px; }
+    .nav-links a { color:white; font-weight:bold; font-size:13px; }
+    .nav-links a:hover { color:var(--orange); }
+    .audit-hero { padding:72px 20px 64px; text-align:center; background:var(--red); color:white; }
+    .eyebrow { margin:0 0 16px; color:var(--orange); text-transform:uppercase; letter-spacing:3px; font-size:13px; font-weight:900; }
+    .audit-hero h1 { margin:0 0 15px; color:var(--white); font-size:clamp(38px,7vw,68px); line-height:1.05; font-weight:900; }
+    .audit-hero h2 { margin:0 0 14px; font-size:clamp(21px,3vw,30px); }
+    .byline { margin:0; font-weight:bold; }
+    main { max-width:1050px; margin:0 auto; padding:52px 20px 76px; }
+    .audit-card { position:relative; margin:0 0 24px; padding:32px 34px; background:var(--white); border:1px solid #e2c9a9; border-radius:16px; box-shadow:6px 6px 0 rgba(198,50,27,.15); }
+    .section-number { color:var(--red); font-size:13px; font-weight:900; letter-spacing:2px; }
+    .audit-card h2 { margin:10px 0 16px; font-size:clamp(24px,4vw,32px); }
+    .audit-card p { margin:0 0 15px; font-size:16px; line-height:1.85; }
+    .audit-card p:last-child { margin-bottom:0; }
+    .audit-nav { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top:32px; }
+    .audit-nav a { display:inline-block; padding:12px 17px; background:var(--orange); color:var(--brown); border:2px solid var(--brown); border-radius:8px; font-weight:900; font-size:13px; }
+    .audit-nav a:hover { background:#ffab63; }
+    footer { background:var(--brown); color:white; text-align:center; padding:34px 20px; }
+    footer p { margin:7px 0; color:#e3c9b9; font-size:14px; }
+    footer a { color:var(--orange); font-weight:bold; }
+    @media(max-width:700px) {
+      nav { justify-content:center; text-align:center; }
+      .nav-links { justify-content:center; gap:12px; }
+      .audit-hero { padding:54px 18px; }
+      main { padding:32px 14px 54px; }
+      .audit-card { padding:24px 20px; }
+      .audit-card p { font-size:15px; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">THE <span>COOP</span></a>
+    <div class="nav-links"><a href="index.html">HOME</a>
+<a href="audit-ux.html">UX AUDIT</a>
+<a href="audit-ui.html">UI AUDIT</a>
+<a href="audit-seo.html">SEO AUDIT</a>
+<a href="audit-performance.html">PERFORMANCE</a>
+<a href="ads.html">OUR ADS</a>
+<a href="landing.html">NEW SAUCE</a>
+<a href="email.html">EMAIL MARKETING</a></div>
+  </nav>
+  <header class="audit-hero">
+    <p class="eyebrow">Website Audit · Technical &amp; Performance</p>
+    <h1>PERFORMANCE AUDIT</h1>
+    <h2>The Coop Website Audit</h2>
+    <p class="byline">Alexa, Lilli, Manny, Mason</p>
+  </header>
+  <main>
+    
+        <section class="audit-card">
+          <div class="section-number">01</div>
+          <h2>Key Performance Findings</h2>
+          <p>During the performance audit the 5 biggest flaws I found was there was a lot of data that was being transferred slowing down the website which was the most important. Next most important was the median time to load the homepage was very slow, almost a minute. The third most important was the LCP under performance thresholds was bad at 3.8 seconds. The fourth issue was that the interaction with the next paint was slow and it took too long. The 5thand final issue was I guess the INP could have been a little bit faster, but also there was nothing really to click through that did not divert you from the homepage so that was really the issue with the INP.</p>
+        </section>
+        <section class="audit-card">
+          <div class="section-number">02</div>
+          <h2>Recommendations</h2>
+          <p>However, running through the performance of the website, everything ran fairly smoothly. As mentioned one of the only major issues was the median run time for a page was 53 seconds which is a long time to load a page, the page should be able to load in a few seconds. There are a lot of images on the homepage and it may be slowing down the load time for the page since the page is trying to load a lot. I would recommend removing some pictures to see if that is the problem. The only way to fix it is to find where the problem actually occurs.</p>
+<p>If the page load time was faster traffic on the page would improve and the abandonment rate on the website would decrease. The LCP was bad for the pages at 3.8 seconds, I would try to optimize the largest picture on the screen in order to lower the largest contentful paint. There was a lot of data transferred when I ran the network panel diagnostics, in order to improve this I would compress large images as well as remove any unused or unnecessary javascript or css codes.</p>
+        </section>
+        <section class="audit-card">
+          <div class="section-number">03</div>
+          <h2>Other Test Results</h2>
+          <p>While there were a few things wrong with the website, there was not much from a performance stand point. There were no errors when I ran the console diagnostics. So there were no changes needed there. The INP test had good metrics. There were not many things to test, but the tests had good metrics and things were not slow. Running the mobile emulation everything went smoothly and the pages loaded as they should every time I ran the test. The overall performance of the website was good, it is a quality website in terms of performance everything is for the most part running how it should be.</p>
+        </section>
+    <div class="audit-nav">
+      <a href="audit-ux.html">UX Audit</a>
+      <a href="audit-ui.html">UI Audit</a>
+      <a href="audit-seo.html">SEO Audit</a>
+      <a href="audit-performance.html">Performance Audit</a>
+      <a href="index.html#coop-project">Project Summary</a>
+    </div>
+  </main>
+  <footer>
+    <p><strong>THE COOP CHICKEN FINGERS</strong></p>
+    <p>WE DON'T PLAY CHICKEN. WE FRY IT.</p>
+    <p>The Coop Sauce Digital Advertising Campaign</p>
+  </footer>
+</body>
+</html>
