@@ -678,3 +678,211 @@ a:focus-visible {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* THE COOP PROJECT SECTION */
+
+.coop-project {
+    background-color: #fffaf3;
+    color: #38271e;
+    padding: 80px 10%;
+    font-family: Arial, sans-serif;
+}
+
+.coop-container {
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+/* HERO */
+
+.coop-hero {
+    text-align: center;
+    padding: 70px 30px;
+    background-color: #432c22;
+    color: #fffaf3;
+    border-radius: 12px;
+}
+
+.coop-eyebrow {
+    color: #d99b61;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.coop-hero h2 {
+    font-size: 64px;
+    letter-spacing: 6px;
+    margin: 10px 0;
+}
+
+.coop-hero h3 {
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+.coop-hero p {
+    max-width: 700px;
+    margin: 15px auto;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* INTRODUCTION */
+
+.coop-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 80px auto;
+}
+
+.coop-intro h3,
+.coop-recommendations > h3 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.coop-intro p {
+    color: #6b5a4e;
+    line-height: 1.9;
+}
+
+/* RECOMMENDATION CARDS */
+
+.coop-recommendations {
+    margin: 80px 0;
+}
+
+.coop-recommendations > h3 {
+    text-align: center;
+}
+
+.coop-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.coop-card {
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 10px;
+    border: 1px solid #eadfd3;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.coop-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(56, 39, 30, 0.10);
+}
+
+.coop-number {
+    color: #c47c3e;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.coop-card h4 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.coop-card p {
+    color: #6b5a4e;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* FEATURE SECTION */
+
+.coop-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    background-color: #f1e5d8;
+    padding: 45px;
+    border-radius: 12px;
+    margin: 80px 0;
+}
+
+.coop-feature-text h3 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.coop-feature-text p {
+    line-height: 1.9;
+    color: #6b5a4e;
+}
+
+.coop-feature-image img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* CONCLUSION */
+
+.coop-conclusion {
+    text-align: center;
+    max-width: 800px;
+    margin: 80px auto 20px;
+}
+
+.coop-conclusion h3 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.coop-conclusion p {
+    color: #6b5a4e;
+    line-height: 1.9;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 768px) {
+
+    .coop-project {
+        padding: 45px 5%;
+    }
+
+    .coop-hero {
+        padding: 45px 20px;
+    }
+
+    .coop-hero h2 {
+        font-size: 42px;
+    }
+
+    .coop-hero h3 {
+        font-size: 20px;
+    }
+
+    .coop-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .coop-feature {
+        grid-template-columns: 1fr;
+        padding: 25px;
+    }
+
+    .coop-feature-image img {
+        height: 240px;
+    }
+
+    .coop-intro h3,
+    .coop-feature-text h3,
+    .coop-conclusion h3 {
+        font-size: 27px;
+    }
+}
