@@ -328,6 +328,131 @@ footer p {
 }
 
 
+
+/* EXECUTIVE SUMMARY / PROJECT OVERVIEW */
+.coop-project {
+  background: var(--white);
+  padding: 85px 20px;
+  color: var(--brown);
+}
+.coop-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.coop-hero {
+  text-align: center;
+  background: var(--cream);
+  border: 2px solid var(--brown);
+  border-radius: 20px;
+  padding: 55px 35px;
+  box-shadow: 10px 10px 0 var(--red);
+  margin-bottom: 55px;
+}
+.coop-eyebrow {
+  color: var(--red);
+  font-size: 13px;
+  letter-spacing: 2.5px;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin: 0 0 14px;
+}
+.coop-hero h2 {
+  color: var(--orange);
+  font-size: clamp(42px, 7vw, 72px);
+  line-height: 1;
+  margin: 0 0 18px;
+  font-weight: 900;
+  text-shadow: 2px 2px var(--brown);
+}
+.coop-hero h3 {
+  font-size: clamp(23px, 3vw, 34px);
+  margin: 0 0 18px;
+}
+.coop-hero > p:last-child,
+.coop-intro p,
+.coop-feature-text p,
+.coop-conclusion > p:last-child {
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.coop-intro {
+  text-align: center;
+  max-width: 850px;
+  margin: 0 auto 60px;
+}
+.coop-intro h3,
+.coop-recommendations > h3 {
+  font-size: clamp(28px, 4vw, 40px);
+  margin: 0 0 18px;
+  font-weight: 900;
+}
+.coop-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+.coop-recommendations > h3 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.coop-card {
+  background: var(--cream);
+  border: 1px solid #e2c9a9;
+  border-radius: 15px;
+  padding: 28px;
+}
+.coop-number {
+  color: var(--red);
+  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+.coop-card h4 {
+  font-size: 22px;
+  margin: 12px 0;
+}
+.coop-card p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0;
+}
+.coop-feature {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  margin: 65px 0;
+  background: var(--brown);
+  color: var(--white);
+  border-radius: 18px;
+  padding: 35px;
+}
+.coop-feature .coop-eyebrow { color: var(--orange); }
+.coop-feature-text h3 {
+  font-size: clamp(28px, 4vw, 42px);
+  margin: 12px 0 18px;
+  line-height: 1.15;
+}
+.coop-feature-image img {
+  display: block;
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.coop-conclusion {
+  text-align: center;
+  background: #fae8cb;
+  border-radius: 18px;
+  padding: 45px 30px;
+}
+.coop-conclusion h3 {
+  font-size: clamp(28px, 4vw, 42px);
+  margin: 12px 0 18px;
+}
+
 /* TEAM / HEADSHOTS */
 .team-section {
   background: var(--cream);
@@ -434,6 +559,7 @@ footer p {
 
   <div class="nav-links">
     <a href="index.html">HOME</a>
+    <a href="#coop-project">PROJECT SUMMARY</a>
     <a href="#food">OUR FOOD</a>
     <a href="ads.html">OUR ADS</a>
     <a href="landing.html">NEW SAUCE</a>
@@ -478,6 +604,51 @@ footer p {
 
 </section>
 
+
+
+<!-- EXECUTIVE SUMMARY / WEBSITE ANALYSIS -->
+<section class="coop-project" id="coop-project">
+  <div class="coop-container">
+    <div class="coop-hero">
+      <p class="coop-eyebrow">Website Analysis &amp; Redesign</p>
+      <h2>THE COOP</h2>
+      <h3>Making Great Chicken Stand Out Through Great Sauce.</h3>
+      <p>The Coop is a local Ames restaurant known for its chicken tenders, fries, and iconic sauces. Our goal was to improve its website experience while highlighting what makes The Coop different from its competition.</p>
+    </div>
+
+    <div class="coop-intro">
+      <h3>Our Project Vision</h3>
+      <p>After conducting an in-depth analysis of The Coop's website, we identified opportunities to improve its user interface (UI), user experience (UX), and competitive advantage. We wanted to create a more visually appealing website that clearly communicates the brand's identity and encourages customers to explore its products.</p>
+    </div>
+
+    <div class="coop-recommendations">
+      <h3>Our Recommendations</h3>
+      <div class="coop-grid">
+        <div class="coop-card"><div class="coop-number">01</div><h4>Highlight the Sauces</h4><p>Many restaurants sell chicken, but The Coop's sauces provide an opportunity to stand out. We recommended creating a landing page that puts the sauces at the center of the customer experience.</p></div>
+        <div class="coop-card"><div class="coop-number">02</div><h4>Improve Website Navigation</h4><p>We redesigned the navigation experience to make each page easier to understand. Clearer navigation helps customers find the products and services they are interested in.</p></div>
+        <div class="coop-card"><div class="coop-number">03</div><h4>Create Clickable Links</h4><p>We incorporated clickable links throughout the website so customers can easily access specific products and services and find additional information.</p></div>
+        <div class="coop-card"><div class="coop-number">04</div><h4>Incorporate Visual Advertising</h4><p>We recommended display advertisements and engaging food visuals to bring the website together and showcase the appeal of The Coop's menu.</p></div>
+      </div>
+    </div>
+
+    <div class="coop-feature">
+      <div class="coop-feature-text">
+        <p class="coop-eyebrow">Our Competitive Advantage</p>
+        <h3>It's More Than Just Chicken.</h3>
+        <p>Our redesign places greater emphasis on The Coop's iconic sauces. By highlighting this part of the brand, we wanted to communicate a stronger identity and differentiate The Coop from other chicken restaurants.</p>
+      </div>
+      <div class="coop-feature-image">
+        <img src="images/coop-sauces.jpg" alt="The Coop sauces" loading="lazy">
+      </div>
+    </div>
+
+    <div class="coop-conclusion">
+      <p class="coop-eyebrow">The Final Vision</p>
+      <h3>A Better Experience for Every Customer.</h3>
+      <p>The Coop already had a strong understanding of its brand identity. Through our recommendations and improvements, we aimed to make the website easier to navigate, more visually engaging, and more direct in communicating the restaurant's offerings.</p>
+    </div>
+  </div>
+</section>
 
 <!-- FOOD SECTION -->
 
@@ -680,24 +851,24 @@ footer p {
     <div class="team-grid">
       <article class="team-card">
         <img
-          src="images/lilli-headshot.png"
+          src="images/Lilli%20Headshot.PNG"
           alt="Headshot of Lilli"
           class="team-photo"
           loading="lazy"
         >
         <h3>Lilli</h3>
-        <p class="team-caption-placeholder">Design Team.</p>
+        <p>Marketing and Campaign Team</p>
       </article>
 
       <article class="team-card">
         <img
-          src="images/headshot.png"
+          src="images/Headshot.png"
           alt="Team member headshot"
           class="team-photo"
           loading="lazy"
         >
-        <h3>Alexa </h3>
-        <p class="team-caption-placeholder">Marketing Lead.</p>
+        <h3>Team Member 2</h3>
+        <p class="team-caption-placeholder">Add name and role/caption here.</p>
       </article>
 
       <article class="team-card">
@@ -707,8 +878,8 @@ footer p {
           class="team-photo"
           loading="lazy"
         >
-        <h3>Mason </h3>
-        <p class="team-caption-placeholder">SEO Specialist.</p>
+        <h3>Team Member 3</h3>
+        <p class="team-caption-placeholder">Add name and role/caption here.</p>
       </article>
 
       <article class="team-card">
@@ -718,8 +889,8 @@ footer p {
           class="team-photo"
           loading="lazy"
         >
-        <h3>Manny </h3>
-        <p class="team-caption-placeholder">UI & UX Lead.</p>
+        <h3>Team Member 4</h3>
+        <p class="team-caption-placeholder">Add name and role/caption here.</p>
       </article>
     </div>
   </div>
