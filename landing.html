@@ -18,9 +18,13 @@
   --white: #fffaf2;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
@@ -29,7 +33,9 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-a { text-decoration: none; }
+a {
+  text-decoration: none;
+}
 
 img {
   max-width: 100%;
@@ -58,7 +64,9 @@ nav {
   font-weight: 900;
 }
 
-.logo span { color: var(--orange); }
+.logo span {
+  color: var(--orange);
+}
 
 .nav-links {
   display: flex;
@@ -73,7 +81,9 @@ nav {
   font-weight: bold;
 }
 
-.nav-links a:hover { color: var(--orange); }
+.nav-links a:hover {
+  color: var(--orange);
+}
 
 /* BUTTONS */
 
@@ -100,7 +110,9 @@ nav {
   color: white;
 }
 
-.button-dark:hover { background: #633324; }
+.button-dark:hover {
+  background: #633324;
+}
 
 .button-light {
   background: var(--cream);
@@ -188,9 +200,13 @@ nav {
   font-weight: 600;
 }
 
-.hero .button-row { justify-content: flex-start; }
+.hero .button-row {
+  justify-content: flex-start;
+}
 
-.hero-visual { text-align: center; }
+.hero-visual {
+  text-align: center;
+}
 
 .hero-visual img {
   width: 300px;
@@ -225,7 +241,9 @@ nav {
   align-items: center;
 }
 
-.sauce-image { text-align: center; }
+.sauce-image {
+  text-align: center;
+}
 
 .sauce-image img {
   display: block;
@@ -236,7 +254,9 @@ nav {
   box-shadow: 16px 16px 0 var(--orange);
 }
 
-.sauce-content .eyebrow { color: var(--orange); }
+.sauce-content .eyebrow {
+  color: var(--orange);
+}
 
 .section-title {
   font-size: clamp(36px, 5vw, 58px);
@@ -350,7 +370,9 @@ nav {
   margin-bottom: 25px;
 }
 
-.ames-visual { text-align: center; }
+.ames-visual {
+  text-align: center;
+}
 
 .ames-visual img {
   width: 300px;
@@ -368,7 +390,9 @@ nav {
   padding: 100px 20px;
 }
 
-.final-cta .eyebrow { color: var(--cream); }
+.final-cta .eyebrow {
+  color: var(--cream);
+}
 
 .final-cta h2 {
   font-size: clamp(44px, 7vw, 76px);
@@ -435,15 +459,18 @@ footer p {
   font-weight: bold;
 }
 
-/* MOBILE */
+/* MOBILE RESPONSIVENESS */
 
 @media (max-width: 800px) {
+
   nav {
     flex-direction: column;
     text-align: center;
   }
 
-  .nav-links { justify-content: center; }
+  .nav-links {
+    justify-content: center;
+  }
 
   .hero-grid,
   .sauce-grid,
@@ -452,15 +479,25 @@ footer p {
     gap: 45px;
   }
 
-  .hero { padding: 165px 22px 65px; }
+  .hero {
+    padding: 165px 22px 65px;
+  }
 
-  .sauce-drips { height: 150px; }
+  .sauce-drips {
+    height: 150px;
+  }
 
-  .hero-content { text-align: center; }
+  .hero-content {
+    text-align: center;
+  }
 
-  .hero .button-row { justify-content: center; }
+  .hero .button-row {
+    justify-content: center;
+  }
 
-  .hero p { font-size: 18px; }
+  .hero p {
+    font-size: 18px;
+  }
 
   .hero-visual img {
     max-width: calc(100% - 20px);
@@ -473,19 +510,29 @@ footer p {
   }
 
   .sauce-content,
-  .ames-content { text-align: center; }
+  .ames-content {
+    text-align: center;
+  }
 
-  .meal-grid { grid-template-columns: 1fr; }
+  .meal-grid {
+    grid-template-columns: 1fr;
+  }
 
   .sauce-points {
     grid-template-columns: 1fr;
     text-align: left;
   }
 
-  .final-cta { padding: 75px 20px; }
+  .final-cta {
+    padding: 75px 20px;
+  }
 
-  .final-cta p { font-size: 18px; }
+  .final-cta p {
+    font-size: 18px;
+  }
+
 }
+
 </style>
 </head>
 
@@ -494,27 +541,38 @@ footer p {
 <!-- HEADER -->
 
 <nav>
+
   <a href="index.html" class="logo">
     THE <span>COOP</span>
   </a>
 
   <div class="nav-links">
+
     <a href="index.html">HOME</a>
+
     <a href="#sauce">OUR SAUCE</a>
+
     <a href="#meals">OUR FOOD</a>
+
     <a href="ads.html">OUR CAMPAIGN</a>
+
     <a href="https://thecoopchickenfingers.com/menu/ames"
-       target="_blank" rel="noopener noreferrer">
+       target="_blank"
+       rel="noopener noreferrer">
       ORDER ONLINE
     </a>
+
   </div>
+
 </nav>
+
 
 <!-- HERO WITH DRIPPING SAUCE -->
 
 <section class="hero">
 
   <div class="sauce-drips" aria-hidden="true">
+
     <svg viewBox="0 0 1440 180"
          preserveAspectRatio="none"
          xmlns="http://www.w3.org/2000/svg">
@@ -574,7 +632,9 @@ footer p {
         C106 26 126 134 89 134
         C47 134 65 24 27 24
         C13 24 7 32 0 32 Z"/>
+
     </svg>
+
   </div>
 
   <div class="container hero-grid">
@@ -598,6 +658,7 @@ footer p {
       </p>
 
       <div class="button-row">
+
         <a href="https://thecoopchickenfingers.com/menu/ames"
            target="_blank"
            rel="noopener noreferrer"
@@ -608,38 +669,61 @@ footer p {
         <a href="#sauce" class="button button-dark">
           MEET THE SAUCE
         </a>
+
       </div>
 
     </div>
 
+    <!-- CORRECTED 300 X 600 ADVERTISEMENT -->
+
     <div class="hero-visual">
-      <img src="images/coop-300x600.png"
-           alt="New Coop Sauce and chicken fingers"
-           width="300" height="600">
+
+      <img
+        src="coop-300x600.png"
+        alt="New Coop Sauce and chicken fingers"
+        width="300"
+        height="600"
+      >
+
     </div>
 
   </div>
+
 </section>
+
 
 <!-- BRAND BANNER -->
 
 <div class="marquee">
+
   CRISPY CHICKEN &bull; GOLDEN FRIES &bull;
   TEXAS TOAST &bull; COOP SAUCE
+
 </div>
+
 
 <!-- WHY THE SAUCE -->
 
 <section class="sauce-section" id="sauce">
+
   <div class="container sauce-grid">
 
+    <!-- CORRECTED 300 X 250 ADVERTISEMENT -->
+
     <div class="sauce-image">
-      <img src="images/coop-300x250.png"
-           alt="The Coop signature dipping sauce"
-           width="300" height="250" loading="lazy">
+
+      <img
+        src="coop-300x250.png"
+        alt="The Coop signature dipping sauce"
+        width="300"
+        height="250"
+        loading="lazy"
+      >
+
     </div>
 
     <div class="sauce-content">
+
       <span class="eyebrow">
         THE DIP THAT MAKES THE DIFFERENCE
       </span>
@@ -662,36 +746,49 @@ footer p {
       </p>
 
       <div class="sauce-points">
+
         <div class="sauce-point">
+
           <strong>Signature Flavor</strong>
+
           <span>
             The Coop's own house dipping sauce,
             ready for every bite.
           </span>
+
         </div>
 
         <div class="sauce-point">
+
           <strong>Made for Dipping</strong>
+
           <span>
             Pair it with chicken fingers,
             fries, and more.
           </span>
+
         </div>
+
       </div>
 
       <a href="https://thecoopchickenfingers.com/menu/ames"
-         target="_blank" rel="noopener noreferrer"
+         target="_blank"
+         rel="noopener noreferrer"
          class="button">
         TRY COOP SAUCE TODAY
       </a>
+
     </div>
 
   </div>
+
 </section>
+
 
 <!-- FEATURED MEALS -->
 
 <section class="meals" id="meals">
+
   <div class="container">
 
     <span class="eyebrow">
@@ -711,63 +808,88 @@ footer p {
     <div class="meal-grid">
 
       <div class="meal-card">
+
         <div class="meal-icon">🍗</div>
+
         <h3>THE FINGER MEAL</h3>
+
         <p>
           Hand-breaded chicken fingers,
           crinkle-cut fries, Texas toast,
           and your dipping sauce.
           A classic for a reason.
         </p>
+
         <a href="https://thecoopchickenfingers.com/menu/ames"
-           target="_blank" rel="noopener noreferrer"
+           target="_blank"
+           rel="noopener noreferrer"
            class="button">
           ORDER A MEAL
         </a>
+
       </div>
 
       <div class="meal-card">
+
         <div class="meal-icon">🍟</div>
+
         <h3>THE FAMILY PACK</h3>
+
         <p>
           Feeding a crowd? Get chicken fingers,
           fries, Texas toast, and a variety
           of sauces for everyone to enjoy.
         </p>
+
         <a href="https://thecoopchickenfingers.com/menu/ames"
-           target="_blank" rel="noopener noreferrer"
+           target="_blank"
+           rel="noopener noreferrer"
            class="button">
           FEED THE FAMILY
         </a>
+
       </div>
 
       <div class="meal-card">
+
         <div class="meal-icon">🥪</div>
+
         <h3>THE COOP SANDWICH</h3>
+
         <p>
           Chicken fingers, bacon, cheese,
           and sauce between two slices
           of Texas toast.
           Now that's a serious sandwich.
         </p>
+
         <a href="https://thecoopchickenfingers.com/menu/ames"
-           target="_blank" rel="noopener noreferrer"
+           target="_blank"
+           rel="noopener noreferrer"
            class="button">
           VIEW THE MENU
         </a>
+
       </div>
 
     </div>
+
   </div>
+
 </section>
+
 
 <!-- AMES SECTION -->
 
 <section class="ames-section">
+
   <div class="container ames-grid">
 
     <div class="ames-content">
-      <span class="eyebrow">RIGHT HERE IN AMES</span>
+
+      <span class="eyebrow">
+        RIGHT HERE IN AMES
+      </span>
 
       <h2 class="section-title">
         YOUR GO-TO CHICKEN SPOT.
@@ -793,24 +915,37 @@ footer p {
       </p>
 
       <a href="https://thecoopchickenfingers.com/menu/ames"
-         target="_blank" rel="noopener noreferrer"
+         target="_blank"
+         rel="noopener noreferrer"
          class="button">
         EXPLORE THE MENU
       </a>
+
     </div>
 
+    <!-- CORRECTED THIRD IMAGE REFERENCE -->
+
     <div class="ames-visual">
-      <img src="images/coop-300x250.png"
-           alt="Coop Sauce digital advertisement"
-           width="300" height="250" loading="lazy">
+
+      <img
+        src="coop-300x250.png"
+        alt="Coop Sauce digital advertisement"
+        width="300"
+        height="250"
+        loading="lazy"
+      >
+
     </div>
 
   </div>
+
 </section>
+
 
 <!-- FINAL CALL TO ACTION -->
 
 <section class="final-cta">
+
   <div class="container">
 
     <span class="eyebrow">
@@ -830,8 +965,10 @@ footer p {
     </p>
 
     <div class="button-row">
+
       <a href="https://thecoopchickenfingers.com/menu/ames"
-         target="_blank" rel="noopener noreferrer"
+         target="_blank"
+         rel="noopener noreferrer"
          class="button button-light">
         ORDER ONLINE NOW
       </a>
@@ -839,18 +976,27 @@ footer p {
       <a href="#sauce" class="button button-dark">
         LEARN ABOUT THE SAUCE
       </a>
+
     </div>
 
   </div>
+
 </section>
+
 
 <!-- LOCATION -->
 
 <section class="location">
+
   <div class="container">
 
-    <span class="eyebrow">COME SEE US</span>
-    <h2>FIND THE COOP IN AMES</h2>
+    <span class="eyebrow">
+      COME SEE US
+    </span>
+
+    <h2>
+      FIND THE COOP IN AMES
+    </h2>
 
     <p>
       2420 Lincoln Way, Suite 103<br>
@@ -858,32 +1004,45 @@ footer p {
     </p>
 
     <a href="https://thecoopchickenfingers.com/ames"
-       target="_blank" rel="noopener noreferrer"
+       target="_blank"
+       rel="noopener noreferrer"
        class="button">
-      LOCATION & INFORMATION
+      LOCATION &amp; INFORMATION
     </a>
 
   </div>
+
 </section>
+
 
 <!-- FOOTER -->
 
 <footer>
+
   <h3>THE COOP CHICKEN FINGERS</h3>
 
-  <p>GOOD CHICKEN. EVEN BETTER SAUCE.</p>
+  <p>
+    GOOD CHICKEN. EVEN BETTER SAUCE.
+  </p>
 
   <div class="footer-links">
+
     <a href="index.html">Home</a>
+
     <a href="ads.html">Our Campaign</a>
+
     <a href="#sauce">Coop Sauce</a>
+
     <a href="https://thecoopchickenfingers.com/menu/ames"
-       target="_blank" rel="noopener noreferrer">
+       target="_blank"
+       rel="noopener noreferrer">
       Order Online
     </a>
+
   </div>
 
   <p>The Coop Sauce Digital Advertising Campaign</p>
+
 </footer>
 
 </body>
