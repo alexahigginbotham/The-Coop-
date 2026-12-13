@@ -123,7 +123,7 @@ nav {
   margin: 0 auto 45px;
 }
 
-/* LEADERBOARD AD */
+/* ADVERTISEMENTS */
 
 .leaderboard-wrap {
   max-width: 850px;
@@ -333,6 +333,367 @@ nav {
   line-height: 1.7;
 }
 
+/* MONTHLY BUDGET */
+
+.budget-section {
+  background: var(--cream);
+  text-align: center;
+}
+
+.budget-total {
+  background: var(--brown);
+  color: white;
+  border-radius: 18px;
+  padding: 40px 25px;
+  margin: 35px 0;
+  box-shadow: 8px 8px 0 var(--red);
+}
+
+.budget-total h3 {
+  font-size: 18px;
+  letter-spacing: 2px;
+  margin: 0 0 15px;
+}
+
+.budget-total .amount {
+  font-size: clamp(55px, 8vw, 85px);
+  font-weight: 900;
+  color: var(--orange);
+  margin: 0;
+}
+
+.budget-total p {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.budget-bar {
+  display: flex;
+  height: 30px;
+  overflow: hidden;
+  border-radius: 8px;
+  margin: 30px 0;
+}
+
+.search-bar {
+  width: 70%;
+  background: var(--red);
+  color: white;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.display-bar {
+  width: 30%;
+  background: var(--orange);
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.budget-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.budget-card {
+  background: var(--light);
+  border: 1px solid #e1c6aa;
+  padding: 35px;
+  border-radius: 14px;
+  text-align: left;
+}
+
+.budget-card h3 {
+  color: var(--red);
+  font-size: 25px;
+  margin-top: 0;
+}
+
+.budget-card .price {
+  font-size: 45px;
+  font-weight: 900;
+  color: var(--brown);
+  margin: 15px 0;
+}
+
+.budget-card p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* PROJECTED PERFORMANCE */
+
+.performance {
+  background: var(--light);
+}
+
+.performance-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 40px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid #e1c6aa;
+}
+
+.performance-table {
+  width: 100%;
+  min-width: 680px;
+  border-collapse: collapse;
+  text-align: left;
+  background: white;
+}
+
+.performance-table th {
+  padding: 20px;
+  background: var(--brown);
+  color: white;
+  font-size: 15px;
+}
+
+.performance-table td {
+  padding: 18px 20px;
+  border-bottom: 1px solid #ead6bd;
+  font-size: 16px;
+}
+
+.performance-table tr:nth-child(even) {
+  background: #fff3df;
+}
+
+.performance-table tr:last-child td {
+  border-bottom: none;
+}
+
+.performance-table td:first-child {
+  font-weight: bold;
+}
+
+.benchmark-note {
+  font-size: 14px;
+  color: #76584a;
+  line-height: 1.8;
+  margin-top: 22px;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 40px;
+}
+
+.metric-card {
+  background: var(--cream);
+  border: 2px solid var(--brown);
+  box-shadow: 5px 5px 0 var(--red);
+  border-radius: 12px;
+  padding: 30px 18px;
+  text-align: center;
+}
+
+.metric-card strong {
+  display: block;
+  font-size: clamp(30px, 4vw, 43px);
+  color: var(--red);
+  margin-bottom: 10px;
+}
+
+.metric-card span {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* REVENUE FORECAST */
+
+.revenue-section {
+  background: var(--red);
+  color: white;
+  text-align: center;
+}
+
+.revenue-section .section-label {
+  color: var(--cream);
+}
+
+.revenue-section .section-text {
+  max-width: 800px;
+  margin: 0 auto 35px;
+}
+
+.revenue-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.revenue-card {
+  background: var(--light);
+  color: var(--brown);
+  padding: 32px;
+  border-radius: 14px;
+  text-align: left;
+}
+
+.revenue-card h3 {
+  font-size: 23px;
+  color: var(--red);
+  margin-top: 0;
+}
+
+.revenue-card p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.revenue-card strong {
+  font-size: 30px;
+  display: block;
+  margin-top: 15px;
+}
+
+.revenue-result {
+  background: var(--brown);
+  color: white;
+  border-radius: 18px;
+  padding: 45px 25px;
+  margin-top: 35px;
+}
+
+.revenue-result h3 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.revenue-result .revenue-amount {
+  font-size: clamp(60px, 10vw, 100px);
+  font-weight: 900;
+  color: var(--orange);
+  margin: 20px 0;
+}
+
+.revenue-result p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.revenue-note {
+  max-width: 800px;
+  margin: 30px auto 0;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* CALCULATIONS */
+
+.calculations {
+  background: var(--cream);
+}
+
+.calculation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.calculation-card {
+  background: var(--light);
+  border: 1px solid #e1c6aa;
+  padding: 28px;
+  border-radius: 12px;
+}
+
+.calculation-card h3 {
+  color: var(--red);
+  font-size: 22px;
+  margin-top: 0;
+}
+
+.calculation-card p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.formula {
+  background: #fbe2c5;
+  border-left: 4px solid var(--orange);
+  padding: 15px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+/* CAMPAIGN EVALUATION */
+
+.evaluation {
+  background: var(--light);
+  text-align: center;
+}
+
+.evaluation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.evaluation-card {
+  background: var(--cream);
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #e1c6aa;
+}
+
+.evaluation-card h3 {
+  color: var(--red);
+  font-size: 22px;
+}
+
+.evaluation-card p {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* RESEARCH SOURCES */
+
+.sources {
+  background: var(--cream);
+  padding: 65px 7%;
+}
+
+.sources h2 {
+  font-size: 30px;
+  margin-top: 0;
+}
+
+.source-card {
+  background: var(--light);
+  border-left: 4px solid var(--red);
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+
+.source-card a {
+  color: var(--red);
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.source-card p {
+  line-height: 1.7;
+  font-size: 15px;
+  margin-bottom: 0;
+}
+
 /* FEATURED HALF-PAGE AD */
 
 .featured {
@@ -436,7 +797,8 @@ footer p {
 .footer-links a {
   color: var(--orange);
   font-weight: bold;
-  margin: 0 12px;
+  display: inline-block;
+  margin: 8px 12px;
 }
 
 /* MOBILE */
@@ -471,7 +833,12 @@ footer p {
     gap: 45px;
   }
 
-  .strategy-grid {
+  .strategy-grid,
+  .budget-grid,
+  .metrics-grid,
+  .revenue-grid,
+  .calculation-grid,
+  .evaluation-grid {
     grid-template-columns: 1fr;
   }
 
@@ -498,6 +865,12 @@ footer p {
   .featured-content p {
     font-size: 17px;
   }
+
+  .budget-card,
+  .revenue-card {
+    padding: 25px;
+  }
+
 }
 
 </style>
@@ -517,7 +890,12 @@ footer p {
     <a href="index.html">HOME</a>
     <a href="#overview">CAMPAIGN</a>
     <a href="#audience">AUDIENCE</a>
+    <a href="#strategy">STRATEGY</a>
+    <a href="#budget">MONTHLY BUDGET</a>
+    <a href="#performance">PROJECTED RESULTS</a>
+    <a href="#revenue">REVENUE</a>
     <a href="landing.html">NEW SAUCE</a>
+    <a href="email.html">EMAIL MARKETING</a>
   </div>
 
 </nav>
@@ -653,8 +1031,6 @@ footer p {
 
   <div class="container audience-grid">
 
-    <!-- 160 x 600 AD -->
-
     <div class="audience-visual">
 
       <a href="landing.html"
@@ -748,7 +1124,7 @@ footer p {
 
 <!-- CAMPAIGN STRATEGY -->
 
-<section class="section strategy">
+<section class="section strategy" id="strategy">
 
   <div class="container">
 
@@ -763,7 +1139,13 @@ footer p {
     <p class="strategy-intro">
       Our digital advertising campaign is
       designed to connect product awareness
-      with real customer action.
+      with real customer action. We propose
+      using local search advertising and
+      display advertisements to reach customers
+      within five miles of The Coop in Ames.
+      Advertisements will focus on lunch and
+      dinner hours when customers are most
+      likely to be considering their next meal.
     </p>
 
     <div class="strategy-grid">
@@ -820,6 +1202,769 @@ footer p {
 </section>
 
 
+<!-- MONTHLY ADVERTISING BUDGET -->
+
+<section class="section budget-section" id="budget">
+
+  <div class="container">
+
+    <span class="section-label">
+      04 / MONTHLY ADVERTISING BUDGET
+    </span>
+
+    <h2 class="section-title">
+      MAKING EVERY DOLLAR COUNT.
+    </h2>
+
+    <p class="section-text">
+      We recommend starting with a manageable
+      monthly advertising budget that allows
+      The Coop to test campaign performance,
+      reach local customers, and make adjustments
+      based on the results.
+    </p>
+
+    <div class="budget-total">
+
+      <h3>TOTAL MONTHLY ADVERTISING BUDGET</h3>
+
+      <div class="amount">$500</div>
+
+      <p>
+        Approximately $16.67 per day
+        based on a 30-day month.
+      </p>
+
+    </div>
+
+    <div class="budget-bar"
+         aria-label="70 percent search advertising and 30 percent display advertising">
+
+      <div class="search-bar">70%</div>
+      <div class="display-bar">30%</div>
+
+    </div>
+
+    <div class="budget-grid">
+
+      <div class="budget-card">
+
+        <h3>GOOGLE SEARCH ADVERTISING</h3>
+
+        <div class="price">$350</div>
+
+        <p><strong>70% of monthly budget</strong></p>
+
+        <p>
+          Search advertisements will reach customers
+          who are actively searching for nearby
+          restaurants, chicken fingers, takeout,
+          and meals near Iowa State University.
+        </p>
+
+        <p>
+          Example search terms include chicken near me,
+          restaurants in Ames, chicken tenders,
+          and food near Iowa State.
+        </p>
+
+        <p>
+          We are allocating the larger portion
+          of our budget to search advertising
+          because these customers are already
+          demonstrating an interest in purchasing food.
+        </p>
+
+      </div>
+
+      <div class="budget-card">
+
+        <h3>DISPLAY ADVERTISING</h3>
+
+        <div class="price">$150</div>
+
+        <p><strong>30% of monthly budget</strong></p>
+
+        <p>
+          Our four digital advertisements will
+          be used to promote Coop Sauce through
+          geographically targeted display advertising.
+        </p>
+
+        <p>
+          The advertisements will introduce the
+          sauce to potential customers and direct
+          them to our dedicated landing page.
+        </p>
+
+        <p>
+          Display advertising will primarily focus
+          on brand awareness and encouraging
+          customers to consider The Coop when
+          deciding where to eat.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PROJECTED CAMPAIGN PERFORMANCE -->
+
+<section class="section performance" id="performance">
+
+  <div class="container">
+
+    <div class="performance-header">
+
+      <span class="section-label">
+        05 / INDUSTRY BENCHMARKS
+      </span>
+
+      <h2 class="section-title">
+        PROJECTED MONTHLY PERFORMANCE
+      </h2>
+
+      <p class="section-text">
+        To estimate how our campaign may perform,
+        we used 2026 restaurant and food industry
+        advertising benchmarks published by
+        LocaliQ and WordStream.
+      </p>
+
+      <p class="section-text">
+        These benchmarks help us create realistic
+        expectations for advertising costs,
+        click-through rates, impressions,
+        and customer conversions.
+      </p>
+
+    </div>
+
+    <div class="table-wrap">
+
+      <table class="performance-table">
+
+        <thead>
+
+          <tr>
+            <th>Performance Metric</th>
+            <th>Search Ads</th>
+            <th>Display Ads</th>
+          </tr>
+
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>Monthly Budget</td>
+            <td>$350</td>
+            <td>$150</td>
+          </tr>
+
+          <tr>
+            <td>Industry Cost Per Click</td>
+            <td>$2.05</td>
+            <td>$4.18</td>
+          </tr>
+
+          <tr>
+            <td>Industry Click-Through Rate</td>
+            <td>6.83%</td>
+            <td>0.12%</td>
+          </tr>
+
+          <tr>
+            <td>Estimated Monthly Impressions</td>
+            <td>2,500</td>
+            <td>29,904</td>
+          </tr>
+
+          <tr>
+            <td>Estimated Monthly Clicks</td>
+            <td>171</td>
+            <td>36</td>
+          </tr>
+
+          <tr>
+            <td>Industry Conversion Benchmark</td>
+            <td>8.05%</td>
+            <td>4.29% (implied lead rate)</td>
+          </tr>
+
+          <tr>
+            <td>Assumed Purchase Conversion Rate</td>
+            <td>5%</td>
+            <td>2%</td>
+          </tr>
+
+          <tr>
+            <td>Expected New Customers</td>
+            <td>8.54</td>
+            <td>0.72</td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <p class="benchmark-note">
+      Industry benchmarks are based on the
+      Restaurants &amp; Food category in the
+      2026 LocaliQ and WordStream reports.
+      The display lead conversion rate is
+      estimated by dividing the reported
+      $4.18 cost per click by the $97.51
+      cost per lead. Display and video
+      benchmarks are used as a planning proxy
+      for our proposed display campaign.
+      Since advertising conversions can include
+      actions other than completed purchases,
+      we use more conservative purchase
+      conversion assumptions of 5% for search
+      and 2% for display advertising.
+    </p>
+
+    <div class="metrics-grid">
+
+      <div class="metric-card">
+
+        <strong>32,404</strong>
+        <span>Estimated Monthly Impressions</span>
+
+      </div>
+
+      <div class="metric-card">
+
+        <strong>207</strong>
+        <span>Estimated Monthly Ad Clicks</span>
+
+      </div>
+
+      <div class="metric-card">
+
+        <strong>9.25</strong>
+        <span>Expected New Customers</span>
+
+      </div>
+
+      <div class="metric-card">
+
+        <strong>0.64%</strong>
+        <span>Combined Click-Through Rate</span>
+
+      </div>
+
+      <div class="metric-card">
+
+        <strong>4.48%</strong>
+        <span>Combined Purchase Conversion Rate</span>
+
+      </div>
+
+      <div class="metric-card">
+
+        <strong>$54.03</strong>
+        <span>Estimated Customer Acquisition Cost</span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- EXPECTED MONTHLY REVENUE -->
+
+<section class="section revenue-section" id="revenue">
+
+  <div class="container">
+
+    <span class="section-label">
+      06 / EXPECTED MONTHLY REVENUE
+    </span>
+
+    <h2 class="section-title">
+      TURNING CLICKS INTO CUSTOMERS.
+    </h2>
+
+    <p class="section-text">
+      Using the estimated number of customers
+      acquired through our advertisements,
+      we can calculate the potential monthly
+      revenue generated by the campaign.
+    </p>
+
+    <div class="revenue-grid">
+
+      <div class="revenue-card">
+
+        <h3>AVERAGE CUSTOMER SPENDING</h3>
+
+        <p>
+          Based on The Coop's online menu,
+          its Finger Meal starts at $9.19.
+          With larger meals, additional sides,
+          and drinks, we estimate that a
+          customer spends approximately $12
+          per visit.
+        </p>
+
+        <strong>$12 per visit</strong>
+
+      </div>
+
+      <div class="revenue-card">
+
+        <h3>MONTHLY VISIT FREQUENCY</h3>
+
+        <p>
+          We assume that a customer acquired
+          through our campaign makes two purchases
+          during the month. This represents an
+          initial purchase followed by one repeat
+          visit, supported by our email marketing
+          and customer retention strategy.
+        </p>
+
+        <strong>2 visits per month</strong>
+
+      </div>
+
+      <div class="revenue-card">
+
+        <h3>MONTHLY CUSTOMER VALUE</h3>
+
+        <p>
+          Multiplying estimated customer spending
+          by the number of monthly visits gives
+          us the estimated monthly revenue
+          generated by each acquired customer.
+        </p>
+
+        <p>$12 × 2 visits = $24</p>
+
+        <strong>$24 per customer</strong>
+
+      </div>
+
+      <div class="revenue-card">
+
+        <h3>EXPECTED NEW CUSTOMERS</h3>
+
+        <p>
+          Using the estimated number of clicks
+          and our assumed purchase conversion
+          rates, we expect approximately 9.25
+          new customers per month.
+        </p>
+
+        <strong>Approximately 9 customers</strong>
+
+      </div>
+
+    </div>
+
+    <div class="revenue-result">
+
+      <h3>PROJECTED MONTHLY REVENUE</h3>
+
+      <div class="revenue-amount">$222</div>
+
+      <p>
+        9.25 expected customers × $12 average spending
+        × 2 monthly purchases
+      </p>
+
+      <p>
+        <strong>Monthly Advertising Budget:</strong>
+        $500
+      </p>
+
+      <p>
+        <strong>Projected Return on Advertising Spend:</strong>
+        0.44x
+      </p>
+
+      <p>
+        <strong>Revenue Less Advertising Spend:</strong>
+        approximately -$278
+      </p>
+
+    </div>
+
+    <p class="revenue-note">
+      Our initial projections suggest that the campaign
+      would generate awareness and new customers but
+      would not immediately recover the monthly
+      advertising spend through direct customer revenue.
+      The Coop would need to improve conversion rates,
+      reduce advertising costs, increase customer
+      spending, or encourage additional repeat visits.
+      Revenue less advertising spend does not account
+      for food costs, labor, or other operating expenses.
+    </p>
+
+    <p class="revenue-note">
+      The $222 projection assumes a repeat visit by
+      each acquired customer within the same month.
+      Without repeat visits, estimated first-purchase
+      revenue would be approximately $111.
+      These are planning estimates, not actual
+      measured campaign results.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- CAMPAIGN CALCULATIONS -->
+
+<section class="section calculations">
+
+  <div class="container">
+
+    <span class="section-label">
+      07 / CAMPAIGN CALCULATIONS
+    </span>
+
+    <h2 class="section-title">
+      HOW WE CALCULATED OUR RESULTS.
+    </h2>
+
+    <p class="section-text">
+      The following calculations demonstrate how
+      we used industry statistics and our proposed
+      advertising budget to estimate campaign performance.
+    </p>
+
+    <div class="calculation-grid">
+
+      <div class="calculation-card">
+
+        <h3>01. ESTIMATED CLICKS</h3>
+
+        <div class="formula">
+          Advertising Budget ÷ Cost Per Click
+        </div>
+
+        <p>
+          Search: $350 ÷ $2.05 = 170.73 clicks
+        </p>
+
+        <p>
+          Display: $150 ÷ $4.18 = 35.89 clicks
+        </p>
+
+        <p>
+          <strong>Total: Approximately 207 clicks</strong>
+        </p>
+
+      </div>
+
+      <div class="calculation-card">
+
+        <h3>02. ESTIMATED IMPRESSIONS</h3>
+
+        <div class="formula">
+          Estimated Clicks ÷ Click-Through Rate
+        </div>
+
+        <p>
+          Search: 170.73 ÷ 0.0683
+          = approximately 2,500 impressions
+        </p>
+
+        <p>
+          Display: 35.885 ÷ 0.0012
+          = approximately 29,904 impressions
+        </p>
+
+        <p>
+          <strong>Total: Approximately 32,404 impressions</strong>
+        </p>
+
+      </div>
+
+      <div class="calculation-card">
+
+        <h3>03. EXPECTED CUSTOMERS</h3>
+
+        <div class="formula">
+          Estimated Clicks × Purchase Conversion Rate
+        </div>
+
+        <p>
+          Search: 170.73 × 5% = 8.54 customers
+        </p>
+
+        <p>
+          Display: 35.89 × 2% = 0.72 customers
+        </p>
+
+        <p>
+          <strong>Total: Approximately 9.25 customers</strong>
+        </p>
+
+      </div>
+
+      <div class="calculation-card">
+
+        <h3>04. EXPECTED MONTHLY REVENUE</h3>
+
+        <div class="formula">
+          Customers × Average Spend × Monthly Visits
+        </div>
+
+        <p>
+          9.25 × $12 × 2 visits
+        </p>
+
+        <p>
+          <strong>Total: Approximately $222</strong>
+        </p>
+
+      </div>
+
+      <div class="calculation-card">
+
+        <h3>05. RETURN ON ADVERTISING SPEND</h3>
+
+        <div class="formula">
+          Expected Revenue ÷ Advertising Spend
+        </div>
+
+        <p>
+          $222 ÷ $500 = 0.44
+        </p>
+
+        <p>
+          <strong>Projected ROAS: 0.44x</strong>
+        </p>
+
+        <p>
+          For every dollar spent on advertising,
+          the campaign is projected to generate
+          approximately 44 cents in monthly revenue.
+        </p>
+
+      </div>
+
+      <div class="calculation-card">
+
+        <h3>06. CUSTOMER ACQUISITION COST</h3>
+
+        <div class="formula">
+          Advertising Spend ÷ Expected New Customers
+        </div>
+
+        <p>
+          $500 ÷ 9.2543 = approximately $54.03
+        </p>
+
+        <p>
+          <strong>Estimated acquisition cost: $54.03</strong>
+        </p>
+
+        <p>
+          This metric helps determine whether the
+          long-term value of each customer can
+          justify the advertising investment.
+        </p>
+
+      </div>
+
+    </div>
+
+    <p class="benchmark-note">
+      Calculations use unrounded values where
+      possible. Displayed totals may differ
+      slightly due to rounding.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- CAMPAIGN EVALUATION -->
+
+<section class="section evaluation">
+
+  <div class="container">
+
+    <span class="section-label">
+      08 / MEASURING SUCCESS
+    </span>
+
+    <h2 class="section-title">
+      TRACK. LEARN. IMPROVE.
+    </h2>
+
+    <p class="section-text">
+      We recommend monitoring campaign performance
+      throughout the month and adjusting our
+      advertising strategy based on which
+      advertisements, audiences, and placements
+      generate the strongest results.
+    </p>
+
+    <div class="evaluation-grid">
+
+      <div class="evaluation-card">
+
+        <h3>ADVERTISING PERFORMANCE</h3>
+
+        <p>
+          Track impressions, click-through rates,
+          and cost per click to understand how
+          effectively our advertisements capture
+          customer attention.
+        </p>
+
+      </div>
+
+      <div class="evaluation-card">
+
+        <h3>CUSTOMER CONVERSIONS</h3>
+
+        <p>
+          Track completed online orders,
+          purchase conversion rates, and
+          campaign-specific coupon redemptions
+          to measure customer actions.
+        </p>
+
+      </div>
+
+      <div class="evaluation-card">
+
+        <h3>REVENUE AND RETENTION</h3>
+
+        <p>
+          Measure advertising revenue, customer
+          acquisition costs, repeat purchases,
+          and return on advertising spend to
+          evaluate overall campaign effectiveness.
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="goal-highlight"
+         style="text-align:left;margin-top:40px;">
+
+      <strong>OUR RECOMMENDATION</strong>
+
+      <p>
+        Begin with a $500 monthly test budget.
+        Review results weekly and shift spending
+        toward the advertisements and search
+        terms producing the most completed orders.
+        Use email marketing to encourage repeat
+        purchases. Avoid increasing the budget
+        until the campaign demonstrates stronger
+        customer acquisition and revenue performance.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- RESEARCH SOURCES -->
+
+<section class="sources" id="sources">
+
+  <div class="container">
+
+    <span class="section-label">
+      09 / RESEARCH AND REFERENCES
+    </span>
+
+    <h2>Industry Research Sources</h2>
+
+    <div class="source-card">
+
+      <a
+        href="https://localiq.com/blog/search-advertising-benchmarks/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LocaliQ — 2026 Search Advertising Benchmarks
+      </a>
+
+      <p>
+        Restaurants &amp; Food industry statistics
+        used to estimate search advertising costs,
+        click-through rates, and conversion benchmarks.
+      </p>
+
+    </div>
+
+    <div class="source-card">
+
+      <a
+        href="https://www.wordstream.com/blog/display-video-ads-benchmarks"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        WordStream — 2026 Display &amp; Video Advertising Benchmarks
+      </a>
+
+      <p>
+        Restaurants &amp; Food industry statistics
+        used to estimate display advertising costs,
+        click-through rates, and implied lead
+        conversion rates.
+      </p>
+
+    </div>
+
+    <div class="source-card">
+
+      <a
+        href="https://thecoopchickenfingers.com/menu/ames"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        The Coop Chicken Fingers — Official Ames Menu
+      </a>
+
+      <p>
+        Menu pricing used to develop our estimated
+        average customer spending of $12 per visit.
+      </p>
+
+    </div>
+
+    <p class="benchmark-note">
+      The monthly advertising budget, purchase
+      conversion assumptions, average order value,
+      and repeat visit frequency are estimates
+      developed by our team for campaign planning
+      purposes. They are not confirmed historical
+      performance data from The Coop.
+    </p>
+
+  </div>
+
+</section>
+
+
 <!-- FEATURED 300 x 600 AD -->
 
 <section class="section featured">
@@ -829,7 +1974,7 @@ footer p {
     <div class="featured-content">
 
       <span class="section-label">
-        04 / THE BIG MESSAGE
+        10 / THE BIG MESSAGE
       </span>
 
       <h2>
@@ -858,8 +2003,6 @@ footer p {
       </a>
 
     </div>
-
-    <!-- 300 x 600 AD -->
 
     <div class="featured-visual">
 
@@ -928,9 +2071,21 @@ footer p {
 
     <a href="index.html">Home</a>
 
-    <a href="ads.html">Campaign</a>
+    <a href="#overview">Campaign</a>
+
+    <a href="#strategy">Strategy</a>
+
+    <a href="#budget">Budget</a>
+
+    <a href="#performance">Projected Results</a>
+
+    <a href="#revenue">Revenue</a>
+
+    <a href="#sources">Research Sources</a>
 
     <a href="landing.html">Coop Sauce</a>
+
+    <a href="email.html">Email Marketing</a>
 
   </div>
 
