@@ -5,15 +5,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<meta name="description"
-content="Explore The Coop Chicken Fingers digital advertising campaign promoting the new Coop Sauce in Ames, Iowa.">
+<meta name="description" content="Explore The Coop Chicken Fingers digital advertising campaign promoting the new Coop Sauce in Ames, Iowa.">
 
 <title>The Coop | Advertising Campaign</title>
 
 <style>
-
-/* BRAND COLORS */
 
 :root {
   --red: #bb3621;
@@ -276,6 +272,43 @@ nav {
   font-size: 17px;
   line-height: 1.7;
   margin: 0;
+}
+
+/* FEATURED FOURTH ADVERTISEMENT */
+
+.featured {
+  background: var(--cream);
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 75px;
+  align-items: center;
+}
+
+.featured-visual {
+  text-align: center;
+}
+
+.featured-visual img {
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+  box-shadow: 17px 17px 0 var(--red);
+}
+
+.featured-content h2 {
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.1;
+  margin: 0 0 25px;
+}
+
+.featured-content p {
+  font-size: 19px;
+  line-height: 1.8;
+  margin-bottom: 28px;
 }
 
 /* CAMPAIGN STRATEGY */
@@ -694,43 +727,6 @@ nav {
   margin-bottom: 0;
 }
 
-/* FEATURED HALF-PAGE AD */
-
-.featured {
-  background: var(--cream);
-}
-
-.featured-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 75px;
-  align-items: center;
-}
-
-.featured-visual {
-  text-align: center;
-}
-
-.featured-visual img {
-  width: 300px;
-  max-width: 100%;
-  height: auto;
-  border-radius: 5px;
-  box-shadow: 17px 17px 0 var(--red);
-}
-
-.featured-content h2 {
-  font-size: clamp(38px, 5vw, 60px);
-  line-height: 1.1;
-  margin: 0 0 25px;
-}
-
-.featured-content p {
-  font-size: 19px;
-  line-height: 1.8;
-  margin-bottom: 28px;
-}
-
 /* BUTTONS */
 
 .button {
@@ -801,7 +797,7 @@ footer p {
   margin: 8px 12px;
 }
 
-/* MOBILE */
+/* MOBILE RESPONSIVENESS */
 
 @media (max-width: 800px) {
 
@@ -870,7 +866,6 @@ footer p {
   .revenue-card {
     padding: 25px;
   }
-
 }
 
 </style>
@@ -890,6 +885,7 @@ footer p {
     <a href="index.html">HOME</a>
     <a href="#overview">CAMPAIGN</a>
     <a href="#audience">AUDIENCE</a>
+    <a href="#featured">OUR ADS</a>
     <a href="#strategy">STRATEGY</a>
     <a href="#budget">MONTHLY BUDGET</a>
     <a href="#performance">PROJECTED RESULTS</a>
@@ -901,7 +897,7 @@ footer p {
 </nav>
 
 
-<!-- HERO AND LEADERBOARD -->
+<!-- FIRST ADVERTISEMENT: HERO AND LEADERBOARD -->
 
 <header class="hero">
 
@@ -949,7 +945,7 @@ footer p {
 </header>
 
 
-<!-- CAMPAIGN OVERVIEW -->
+<!-- SECOND ADVERTISEMENT: CAMPAIGN OVERVIEW -->
 
 <section class="section overview" id="overview">
 
@@ -996,8 +992,6 @@ footer p {
 
     </div>
 
-    <!-- 300 x 250 AD -->
-
     <div class="overview-visual">
 
       <a href="landing.html"
@@ -1025,7 +1019,7 @@ footer p {
 </section>
 
 
-<!-- TARGET AUDIENCE -->
+<!-- THIRD ADVERTISEMENT: TARGET AUDIENCE -->
 
 <section class="section audience" id="audience">
 
@@ -1122,6 +1116,72 @@ footer p {
 </section>
 
 
+<!-- FOURTH ADVERTISEMENT: FEATURED 300 X 600 AD -->
+
+<section class="section featured" id="featured">
+
+  <div class="container featured-grid">
+
+    <div class="featured-content">
+
+      <span class="section-label">
+        03 / THE BIG MESSAGE
+      </span>
+
+      <h2>
+        THE CHICKEN IS GOOD.<br>
+        THE SAUCE MAKES IT BETTER.
+      </h2>
+
+      <p>
+        The Coop is already known for
+        chicken fingers people can depend on.
+        Our advertisements give customers
+        one more reason to choose The Coop:
+        the sauce.
+      </p>
+
+      <p>
+        By making the sauce the center of
+        our campaign, we're creating an
+        additional reason for students
+        and families to visit The Coop
+        website and order their next meal.
+      </p>
+
+      <a href="landing.html" class="button">
+        DISCOVER COOP SAUCE
+      </a>
+
+    </div>
+
+    <div class="featured-visual">
+
+      <a href="landing.html"
+         class="ad-link"
+         aria-label="Discover the new Coop Sauce">
+
+        <img
+          src="coop-300x600.png"
+          alt="The Coop Sauce Half Page Advertisement"
+          width="300"
+          height="600"
+          loading="lazy"
+        >
+
+      </a>
+
+      <p class="ad-hint">
+        Click to explore the new Coop Sauce.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
 <!-- CAMPAIGN STRATEGY -->
 
 <section class="section strategy" id="strategy">
@@ -1129,7 +1189,7 @@ footer p {
   <div class="container">
 
     <span class="section-label">
-      03 / OUR STRATEGY
+      04 / OUR STRATEGY
     </span>
 
     <h2 class="section-title">
@@ -1209,7 +1269,7 @@ footer p {
   <div class="container">
 
     <span class="section-label">
-      04 / MONTHLY ADVERTISING BUDGET
+      05 / MONTHLY ADVERTISING BUDGET
     </span>
 
     <h2 class="section-title">
@@ -1322,7 +1382,7 @@ footer p {
     <div class="performance-header">
 
       <span class="section-label">
-        05 / INDUSTRY BENCHMARKS
+        06 / INDUSTRY BENCHMARKS
       </span>
 
       <h2 class="section-title">
@@ -1331,7 +1391,7 @@ footer p {
 
       <p class="section-text">
         To estimate how our campaign may perform,
-        we used 2026 restaurant and food industry
+        we used restaurant and food industry
         advertising benchmarks published by
         LocaliQ and WordStream.
       </p>
@@ -1418,7 +1478,7 @@ footer p {
     <p class="benchmark-note">
       Industry benchmarks are based on the
       Restaurants &amp; Food category in the
-      2026 LocaliQ and WordStream reports.
+      LocaliQ and WordStream reports.
       The display lead conversion rate is
       estimated by dividing the reported
       $4.18 cost per click by the $97.51
@@ -1490,7 +1550,7 @@ footer p {
   <div class="container">
 
     <span class="section-label">
-      06 / EXPECTED MONTHLY REVENUE
+      07 / EXPECTED MONTHLY REVENUE
     </span>
 
     <h2 class="section-title">
@@ -1635,7 +1695,7 @@ footer p {
   <div class="container">
 
     <span class="section-label">
-      07 / CAMPAIGN CALCULATIONS
+      08 / CAMPAIGN CALCULATIONS
     </span>
 
     <h2 class="section-title">
@@ -1804,7 +1864,7 @@ footer p {
   <div class="container">
 
     <span class="section-label">
-      08 / MEASURING SUCCESS
+      09 / MEASURING SUCCESS
     </span>
 
     <h2 class="section-title">
@@ -1892,7 +1952,7 @@ footer p {
   <div class="container">
 
     <span class="section-label">
-      09 / RESEARCH AND REFERENCES
+      10 / RESEARCH AND REFERENCES
     </span>
 
     <h2>Industry Research Sources</h2>
@@ -1904,7 +1964,7 @@ footer p {
         target="_blank"
         rel="noopener noreferrer"
       >
-        LocaliQ — 2026 Search Advertising Benchmarks
+        LocaliQ — Search Advertising Benchmarks
       </a>
 
       <p>
@@ -1922,7 +1982,7 @@ footer p {
         target="_blank"
         rel="noopener noreferrer"
       >
-        WordStream — 2026 Display &amp; Video Advertising Benchmarks
+        WordStream — Display &amp; Video Advertising Benchmarks
       </a>
 
       <p>
@@ -1965,73 +2025,7 @@ footer p {
 </section>
 
 
-<!-- FEATURED 300 x 600 AD -->
-
-<section class="section featured">
-
-  <div class="container featured-grid">
-
-    <div class="featured-content">
-
-      <span class="section-label">
-        10 / THE BIG MESSAGE
-      </span>
-
-      <h2>
-        THE CHICKEN IS GOOD.<br>
-        THE SAUCE MAKES IT BETTER.
-      </h2>
-
-      <p>
-        The Coop is already known for
-        chicken fingers people can depend on.
-        Our advertisements give customers
-        one more reason to choose The Coop:
-        the sauce.
-      </p>
-
-      <p>
-        By making the sauce the center of
-        our campaign, we're creating an
-        additional reason for students
-        and families to visit The Coop
-        website and order their next meal.
-      </p>
-
-      <a href="landing.html" class="button">
-        DISCOVER COOP SAUCE
-      </a>
-
-    </div>
-
-    <div class="featured-visual">
-
-      <a href="landing.html"
-         class="ad-link"
-         aria-label="Discover the new Coop Sauce">
-
-        <img
-          src="coop-300x600.png"
-          alt="The Coop Sauce Half Page Advertisement"
-          width="300"
-          height="600"
-          loading="lazy"
-        >
-
-      </a>
-
-      <p class="ad-hint">
-        Click to explore the new Coop Sauce.
-      </p>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- FINAL CTA -->
+<!-- FINAL CALL TO ACTION -->
 
 <section class="final-cta">
 
@@ -2072,6 +2066,10 @@ footer p {
     <a href="index.html">Home</a>
 
     <a href="#overview">Campaign</a>
+
+    <a href="#audience">Audience</a>
+
+    <a href="#featured">Our Ads</a>
 
     <a href="#strategy">Strategy</a>
 
